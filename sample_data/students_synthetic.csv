@@ -1,0 +1,10 @@
+record_id,city,study_hours,attendance_pct,exam_score
+1,Marrakech,4,85,73
+2,Rabat,6,92,81
+3,Casablanca,3,78,68
+4,Agadir,8,95,89
+5,Fes,5,,75
+6,Tangier,7,90,84
+7,Marrakech,40,87,77
+8,Rabat,,82,70
+8,Rabat,,82,70
